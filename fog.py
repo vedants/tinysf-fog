@@ -120,6 +120,7 @@ def main(out="fog.json"):
             fog = ramp(btd, CONFIG["btd_low"], CONFIG["btd_high"]) * (t11 >= CONFIG["low_cloud_min_t11"])
             hoods[pl["id"]] = {"fog": round(fog, 2), "how": "night", "btd": round(float(btd), 1), "t11": round(float(t11), 1)}
         elif z <= CONFIG["day_zenith"]:
+            refl = refl / max(0.1, math.cos(math.radians(z)))  # the file's reflectance isn't corrected for a low sun
             fog = ramp(refl, CONFIG["refl_low"], CONFIG["refl_high"]) * ramp(t11, CONFIG["warm_low"], CONFIG["warm_high"])
             hoods[pl["id"]] = {"fog": round(fog, 2), "how": "day", "refl": round(float(refl), 3), "t11": round(float(t11), 1)}
         else:  # dawn and dusk: neither test holds up, so say nothing
