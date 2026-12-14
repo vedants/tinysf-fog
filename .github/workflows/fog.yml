@@ -1,0 +1,28 @@
+name: fog
+on:
+  schedule:
+    - cron: "4,19,34,49 * * * *"   # every 15 min, off the hour; GitHub may run it a few minutes late
+  workflow_dispatch:
+concurrency: { group: fog, cancel-in-progress: false }
+permissions: { contents: write }
+jobs:
+  fog:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+      - name: Previous output
+        run: curl -sf https://raw.githubusercontent.com/${{ github.repository }}/data/fog.json -o fog.json || true
+      - name: Read the latest GOES-18 scan
+        id: fog
+        run: python fog.py
+      - name: Publish to the data branch (one commit, replaced each time, so history doesn't grow)
+        if: steps.fog.outputs.changed == 'yes'
+        run: |
+          mkdir out && cp fog.json out/ && cd out
+          git init -q -b data && git add fog.json
+          git -c user.name="tinysf-fog" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Fog from the latest GOES-18 scan"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" data

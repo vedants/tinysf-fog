@@ -1,0 +1,412 @@
+[
+{
+"id": "outer-sunset",
+"lat": 37.752,
+"lon": -122.4985
+},
+{
+"id": "inner-sunset",
+"lat": 37.7615,
+"lon": -122.468
+},
+{
+"id": "outer-richmond",
+"lat": 37.7765,
+"lon": -122.496
+},
+{
+"id": "inner-richmond",
+"lat": 37.7795,
+"lon": -122.465
+},
+{
+"id": "presidio",
+"lat": 37.7965,
+"lon": -122.464
+},
+{
+"id": "marina",
+"lat": 37.801,
+"lon": -122.438
+},
+{
+"id": "north-beach",
+"lat": 37.8005,
+"lon": -122.4095
+},
+{
+"id": "soma",
+"lat": 37.7805,
+"lon": -122.4
+},
+{
+"id": "hayes-valley",
+"lat": 37.778,
+"lon": -122.431
+},
+{
+"id": "castro",
+"lat": 37.761,
+"lon": -122.437
+},
+{
+"id": "twin-peaks",
+"lat": 37.7465,
+"lon": -122.45
+},
+{
+"id": "mission",
+"lat": 37.758,
+"lon": -122.414
+},
+{
+"id": "dogpatch",
+"lat": 37.759,
+"lon": -122.391
+},
+{
+"id": "bernal",
+"lat": 37.74,
+"lon": -122.413
+},
+{
+"id": "bayview",
+"lat": 37.73,
+"lon": -122.387
+},
+{
+"id": "excelsior",
+"lat": 37.7215,
+"lon": -122.43
+},
+{
+"id": "west-portal",
+"lat": 37.737,
+"lon": -122.472
+},
+{
+"id": "lake-merced",
+"lat": 37.72,
+"lon": -122.491
+},
+{
+"id": "sausalito",
+"lat": 37.859,
+"lon": -122.487
+},
+{
+"id": "mill-valley",
+"lat": 37.906,
+"lon": -122.545
+},
+{
+"id": "tiburon",
+"lat": 37.878,
+"lon": -122.456
+},
+{
+"id": "headlands",
+"lat": 37.833,
+"lon": -122.518
+},
+{
+"id": "stinson",
+"lat": 37.861,
+"lon": -122.575
+},
+{
+"id": "berkeley",
+"lat": 37.87,
+"lon": -122.273
+},
+{
+"id": "north-berkeley",
+"lat": 37.889,
+"lon": -122.278
+},
+{
+"id": "berkeley-marina",
+"lat": 37.865,
+"lon": -122.313
+},
+{
+"id": "berkeley-hills",
+"lat": 37.88,
+"lon": -122.246
+},
+{
+"id": "elmwood",
+"lat": 37.856,
+"lon": -122.25
+},
+{
+"id": "albany",
+"lat": 37.888,
+"lon": -122.298
+},
+{
+"id": "emeryville",
+"lat": 37.838,
+"lon": -122.289
+},
+{
+"id": "oakland",
+"lat": 37.8044,
+"lon": -122.2712
+},
+{
+"id": "west-oakland",
+"lat": 37.811,
+"lon": -122.296
+},
+{
+"id": "lake-merritt",
+"lat": 37.804,
+"lon": -122.255
+},
+{
+"id": "rockridge",
+"lat": 37.844,
+"lon": -122.251
+},
+{
+"id": "temescal",
+"lat": 37.835,
+"lon": -122.263
+},
+{
+"id": "fruitvale",
+"lat": 37.775,
+"lon": -122.224
+},
+{
+"id": "east-oakland",
+"lat": 37.755,
+"lon": -122.185
+},
+{
+"id": "montclair",
+"lat": 37.827,
+"lon": -122.211
+},
+{
+"id": "oakland-hills",
+"lat": 37.806,
+"lon": -122.178
+},
+{
+"id": "alameda",
+"lat": 37.765,
+"lon": -122.245
+},
+{
+"id": "alameda-point",
+"lat": 37.785,
+"lon": -122.305
+},
+{
+"id": "bay-farm",
+"lat": 37.737,
+"lon": -122.243
+},
+{
+"id": "san-leandro",
+"lat": 37.725,
+"lon": -122.156
+},
+{
+"id": "castro-valley",
+"lat": 37.695,
+"lon": -122.08
+},
+{
+"id": "hayward",
+"lat": 37.669,
+"lon": -122.081
+},
+{
+"id": "union-city",
+"lat": 37.593,
+"lon": -122.044
+},
+{
+"id": "fremont",
+"lat": 37.55,
+"lon": -121.985
+},
+{
+"id": "newark",
+"lat": 37.53,
+"lon": -122.04
+},
+{
+"id": "daly-city",
+"lat": 37.6879,
+"lon": -122.4702
+},
+{
+"id": "pacifica",
+"lat": 37.6138,
+"lon": -122.4869
+},
+{
+"id": "south-sf",
+"lat": 37.6547,
+"lon": -122.418
+},
+{
+"id": "brisbane",
+"lat": 37.6808,
+"lon": -122.4
+},
+{
+"id": "san-bruno",
+"lat": 37.625,
+"lon": -122.423
+},
+{
+"id": "sfo",
+"lat": 37.616,
+"lon": -122.386
+},
+{
+"id": "millbrae",
+"lat": 37.599,
+"lon": -122.395
+},
+{
+"id": "burlingame",
+"lat": 37.578,
+"lon": -122.348
+},
+{
+"id": "montara",
+"lat": 37.542,
+"lon": -122.516
+},
+{
+"id": "half-moon-bay",
+"lat": 37.464,
+"lon": -122.429
+},
+{
+"id": "san-mateo",
+"lat": 37.563,
+"lon": -122.323
+},
+{
+"id": "foster-city",
+"lat": 37.5585,
+"lon": -122.2711
+},
+{
+"id": "belmont",
+"lat": 37.52,
+"lon": -122.287
+},
+{
+"id": "redwood-city",
+"lat": 37.485,
+"lon": -122.232
+},
+{
+"id": "woodside",
+"lat": 37.43,
+"lon": -122.254
+},
+{
+"id": "menlo-park",
+"lat": 37.453,
+"lon": -122.182
+},
+{
+"id": "palo-alto",
+"lat": 37.444,
+"lon": -122.155
+},
+{
+"id": "los-altos",
+"lat": 37.385,
+"lon": -122.114
+},
+{
+"id": "mountain-view",
+"lat": 37.39,
+"lon": -122.082
+},
+{
+"id": "sunnyvale",
+"lat": 37.372,
+"lon": -122.036
+},
+{
+"id": "cupertino",
+"lat": 37.321,
+"lon": -122.034
+},
+{
+"id": "santa-clara",
+"lat": 37.356,
+"lon": -121.96
+},
+{
+"id": "alviso",
+"lat": 37.426,
+"lon": -121.975
+},
+{
+"id": "milpitas",
+"lat": 37.432,
+"lon": -121.899
+},
+{
+"id": "north-san-jose",
+"lat": 37.403,
+"lon": -121.935
+},
+{
+"id": "san-jose",
+"lat": 37.336,
+"lon": -121.889
+},
+{
+"id": "berryessa",
+"lat": 37.387,
+"lon": -121.86
+},
+{
+"id": "east-san-jose",
+"lat": 37.36,
+"lon": -121.825
+},
+{
+"id": "evergreen",
+"lat": 37.308,
+"lon": -121.78
+},
+{
+"id": "willow-glen",
+"lat": 37.305,
+"lon": -121.899
+},
+{
+"id": "almaden",
+"lat": 37.226,
+"lon": -121.857
+},
+{
+"id": "campbell",
+"lat": 37.2872,
+"lon": -121.95
+},
+{
+"id": "saratoga",
+"lat": 37.264,
+"lon": -122.022
+},
+{
+"id": "los-gatos",
+"lat": 37.231,
+"lon": -121.965
+}
+]
